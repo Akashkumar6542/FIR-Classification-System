@@ -1,0 +1,6 @@
+streamlit
+pytesseract
+numpy
+pdf2image
+scikit-learn
+Pillow
